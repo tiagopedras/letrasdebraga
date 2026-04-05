@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Letras de Braga</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="#" class="site-title" id="site-title-link">
+        <span class="site-title-main">Letras</span>
+        <span class="site-title-sub">de Braga</span>
+      </a>
+      <div class="filters" id="filters-container">
+        <!-- Filters injected by JS -->
+      </div>
+    </div>
+  </header>
+
+  <main id="grid-wrapper">
+    <div id="logo-grid"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-panel">
+      <button class="modal-close" id="modal-close" aria-label="Fechar">&times;</button>
+      <div class="modal-body">
+        <div class="modal-logo-wrap">
+          <img id="modal-logo-img" src="" alt="" class="modal-logo-img">
+        </div>
+        <div class="modal-info">
+          <h2 class="modal-name" id="modal-name"></h2>
+          <p class="modal-description" id="modal-description"></p>
+          <dl class="modal-params" id="modal-params"></dl>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

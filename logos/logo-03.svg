@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <rect width="96" height="96" fill="#c4622d"/>
+  <!-- circular badge -->
+  <circle cx="48" cy="48" r="40" fill="none" stroke="#f5f0e0" stroke-width="1.5"/>
+  <circle cx="48" cy="48" r="36" fill="none" stroke="#f5f0e0" stroke-width="0.5"/>
+  <!-- decorative dots on circle -->
+  <circle cx="48" cy="10" r="2" fill="#f5f0e0"/>
+  <circle cx="48" cy="86" r="2" fill="#f5f0e0"/>
+  <circle cx="10" cy="48" r="2" fill="#f5f0e0"/>
+  <circle cx="86" cy="48" r="2" fill="#f5f0e0"/>
+  <text x="48" y="34" fill="#f5f0e0" font-family="Georgia, serif" font-size="8" text-anchor="middle" letter-spacing="4">CAFÉ</text>
+  <text x="48" y="58" fill="#f5f0e0" font-family="Georgia, serif" font-size="21" text-anchor="middle" font-weight="bold" letter-spacing="0">VIANNA</text>
+  <line x1="20" y1="66" x2="76" y2="66" stroke="#f5f0e0" stroke-width="0.8"/>
+  <text x="48" y="76" fill="#f5f0e0" font-family="Georgia, serif" font-size="6" text-anchor="middle" letter-spacing="3">FUNDADO 1898</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 96" width="144" height="96">
+  <rect width="144" height="96" fill="#111111"/>
+  <rect x="5" y="5" width="134" height="86" fill="none" stroke="#c8a040" stroke-width="1.5"/>
+  <!-- crown -->
+  <g transform="translate(52,10)" fill="#c8a040">
+    <polygon points="20,0 40,20 33,10 20,20 7,10 0,20 20,0"/>
+    <rect x="2" y="19" width="36" height="8" rx="1"/>
+  </g>
+  <text x="72" y="56" fill="#c8a040" font-family="Georgia, serif" font-size="8" text-anchor="middle" letter-spacing="3">OURIVESARIA</text>
+  <line x1="20" y1="62" x2="124" y2="62" stroke="#c8a040" stroke-width="0.5"/>
+  <text x="72" y="80" fill="#c8a040" font-family="Georgia, serif" font-size="22" text-anchor="middle" font-weight="bold" letter-spacing="3">REAL</text>
+</svg>

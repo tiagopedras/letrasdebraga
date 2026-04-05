@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" width="120" height="72">
+  <rect width="120" height="72" fill="#6b4423"/>
+  <!-- wheat motif lines -->
+  <line x1="0" y1="0" x2="120" y2="0" stroke="#c8a060" stroke-width="4"/>
+  <line x1="0" y1="72" x2="120" y2="72" stroke="#c8a060" stroke-width="4"/>
+  <!-- simple wheat stalks -->
+  <g opacity="0.4" stroke="#f5e8c0" stroke-width="1" fill="none">
+    <line x1="10" y1="60" x2="10" y2="20"/>
+    <ellipse cx="10" cy="18" rx="3" ry="6" fill="#f5e8c0" stroke="none"/>
+    <line x1="18" y1="60" x2="18" y2="24"/>
+    <ellipse cx="18" cy="22" rx="3" ry="6" fill="#f5e8c0" stroke="none"/>
+    <line x1="102" y1="60" x2="102" y2="20"/>
+    <ellipse cx="102" cy="18" rx="3" ry="6" fill="#f5e8c0" stroke="none"/>
+    <line x1="110" y1="60" x2="110" y2="24"/>
+    <ellipse cx="110" cy="22" rx="3" ry="6" fill="#f5e8c0" stroke="none"/>
+  </g>
+  <text x="60" y="28" fill="#f5e8c0" font-family="Georgia, serif" font-size="7" text-anchor="middle" letter-spacing="3">PADARIA</text>
+  <text x="60" y="44" fill="#c8a060" font-family="Georgia, serif" font-size="11" text-anchor="middle" font-weight="bold" letter-spacing="1">SÃO MARCOS</text>
+  <text x="60" y="58" fill="#f5e8c0" font-family="Georgia, serif" font-size="6" text-anchor="middle" letter-spacing="2">· BRAGA ·</text>
+</svg>

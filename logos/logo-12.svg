@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 96" width="192" height="96">
+  <rect width="192" height="96" fill="#1a2d5a"/>
+  <!-- bold typography approach -->
+  <rect x="0" y="0" width="192" height="20" fill="#f5f0e0"/>
+  <rect x="0" y="76" width="192" height="20" fill="#f5f0e0"/>
+  <text x="96" y="15" fill="#1a2d5a" font-family="Arial Black, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="900" letter-spacing="8">DROGARIA</text>
+  <text x="96" y="57" fill="#f5f0e0" font-family="Arial Black, Arial, sans-serif" font-size="36" text-anchor="middle" font-weight="900" letter-spacing="2">MINHO</text>
+  <text x="96" y="91" fill="#1a2d5a" font-family="Arial, sans-serif" font-size="9" text-anchor="middle" letter-spacing="12">BRAGA</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 96" width="192" height="96">
+  <rect width="192" height="96" fill="#1a2c5a"/>
+  <!-- art deco lines -->
+  <line x1="0" y1="10" x2="192" y2="10" stroke="#c8a040" stroke-width="3"/>
+  <line x1="0" y1="86" x2="192" y2="86" stroke="#c8a040" stroke-width="3"/>
+  <line x1="0" y1="14" x2="192" y2="14" stroke="#c8a040" stroke-width="0.8"/>
+  <line x1="0" y1="82" x2="192" y2="82" stroke="#c8a040" stroke-width="0.8"/>
+  <!-- side deco -->
+  <line x1="10" y1="10" x2="10" y2="86" stroke="#c8a040" stroke-width="1.5"/>
+  <line x1="182" y1="10" x2="182" y2="86" stroke="#c8a040" stroke-width="1.5"/>
+  <!-- stars/diamonds -->
+  <polygon points="96,18 99,24 96,30 93,24" fill="#c8a040"/>
+  <polygon points="96,66 99,72 96,78 93,72" fill="#c8a040"/>
+  <text x="96" y="40" fill="#f5f0e0" font-family="Georgia, serif" font-size="9" text-anchor="middle" letter-spacing="8" font-style="italic">HOTEL</text>
+  <text x="96" y="62" fill="#c8a040" font-family="Georgia, serif" font-size="24" text-anchor="middle" letter-spacing="4" font-weight="bold">TURISMO</text>
+</svg>

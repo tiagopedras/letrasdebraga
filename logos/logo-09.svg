@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" width="120" height="96">
+  <rect width="120" height="96" fill="#1a4a4a"/>
+  <!-- clock face -->
+  <circle cx="28" cy="36" r="22" fill="none" stroke="#c8a040" stroke-width="1.5"/>
+  <circle cx="28" cy="36" r="18" fill="none" stroke="#c8a040" stroke-width="0.5"/>
+  <circle cx="28" cy="36" r="2" fill="#c8a040"/>
+  <!-- clock hands -->
+  <line x1="28" y1="36" x2="28" y2="20" stroke="#c8a040" stroke-width="2" stroke-linecap="round"/>
+  <line x1="28" y1="36" x2="38" y2="40" stroke="#c8a040" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- hour marks -->
+  <line x1="28" y1="15" x2="28" y2="18" stroke="#c8a040" stroke-width="1.5"/>
+  <line x1="28" y1="54" x2="28" y2="57" stroke="#c8a040" stroke-width="1.5"/>
+  <line x1="7" y1="36" x2="10" y2="36" stroke="#c8a040" stroke-width="1.5"/>
+  <line x1="46" y1="36" x2="49" y2="36" stroke="#c8a040" stroke-width="1.5"/>
+  <text x="80" y="32" fill="#f5f0e0" font-family="Georgia, serif" font-size="8" text-anchor="middle" letter-spacing="1">RELOJOARIA</text>
+  <line x1="58" y1="38" x2="110" y2="38" stroke="#c8a040" stroke-width="0.5"/>
+  <text x="80" y="56" fill="#c8a040" font-family="Georgia, serif" font-size="22" text-anchor="middle" font-weight="bold">COSTA</text>
+  <text x="60" y="78" fill="#c8a040" font-family="Georgia, serif" font-size="6" text-anchor="middle" letter-spacing="2">BRAGA · DESDE 1946</text>
+</svg>

@@ -1,0 +1,202 @@
+const LOGOS_DATA = {
+  filters: [
+    { key: "type",     label: "Tipo"     },
+    { key: "style",    label: "Estilo"   },
+    { key: "decade",   label: "Década"   },
+    { key: "material", label: "Material" }
+  ],
+  logos: [
+    {
+      id: "arco",
+      name: "Pastelaria Arco",
+      image: "logos/logo-01.svg",
+      gridWidth: 5,
+      gridHeight: 3,
+      description: "Pastelaria tradicional fundada em meados do século XX, conhecida pelas suas especialidades de forno e bolos regionais.",
+      type: "Alimentação",
+      style: "Art Déco",
+      decade: "1950",
+      material: "Pintado"
+    },
+    {
+      id: "turismo",
+      name: "Hotel Turismo",
+      image: "logos/logo-02.svg",
+      gridWidth: 8,
+      gridHeight: 4,
+      description: "Emblemático hotel no centro histórico de Braga, recebeu figuras ilustres ao longo das suas décadas de actividade.",
+      type: "Alojamento",
+      style: "Art Déco",
+      decade: "1940",
+      material: "Metal"
+    },
+    {
+      id: "vianna",
+      name: "Café Vianna",
+      image: "logos/logo-03.svg",
+      gridWidth: 4,
+      gridHeight: 4,
+      description: "Café histórico na Praça da República, ponto de encontro da intelectualidade bracarense desde a sua fundação.",
+      type: "Alimentação",
+      style: "Neoclássico",
+      decade: "1930",
+      material: "Mosaico"
+    },
+    {
+      id: "central",
+      name: "Farmácia Central",
+      image: "logos/logo-04.svg",
+      gridWidth: 6,
+      gridHeight: 3,
+      description: "Farmácia de referência no coração da cidade, com tradição de serviço e aconselhamento farmacêutico.",
+      type: "Serviços",
+      style: "Moderno",
+      decade: "1960",
+      material: "Néon"
+    },
+    {
+      id: "samarcos",
+      name: "Padaria São Marcos",
+      image: "logos/logo-05.svg",
+      gridWidth: 5,
+      gridHeight: 3,
+      description: "Padaria de bairro com receitas tradicionais transmitidas de geração em geração, especialistas em broa e pão de centeio.",
+      type: "Alimentação",
+      style: "Pintado à mão",
+      decade: "1970",
+      material: "Pintado"
+    },
+    {
+      id: "frangos",
+      name: "Casa dos Frangos",
+      image: "logos/logo-06.svg",
+      gridWidth: 8,
+      gridHeight: 5,
+      description: "Restaurante especializado em frango assado com a típica receita minhota, referência gastronómica da região.",
+      type: "Alimentação",
+      style: "Pintado à mão",
+      decade: "1980",
+      material: "Pintado"
+    },
+    {
+      id: "braganca",
+      name: "Livraria Bragança",
+      image: "logos/logo-07.svg",
+      gridWidth: 4,
+      gridHeight: 3,
+      description: "Livraria independente com vasta selecção de obras sobre história e cultura regional do Minho.",
+      type: "Comércio",
+      style: "Vintage",
+      decade: "1950",
+      material: "Pintado"
+    },
+    {
+      id: "moderna",
+      name: "Barbearia Moderna",
+      image: "logos/logo-08.svg",
+      gridWidth: 5,
+      gridHeight: 4,
+      description: "Barbearia com tradição de precisão e cuidado, onde o ritual do barbear é levado a sério desde a sua abertura.",
+      type: "Serviços",
+      style: "Moderno",
+      decade: "1960",
+      material: "Néon"
+    },
+    {
+      id: "costa",
+      name: "Relojoaria Costa",
+      image: "logos/logo-09.svg",
+      gridWidth: 5,
+      gridHeight: 4,
+      description: "Especialistas em relojoaria e ourivesaria, com atelier de reparação e colecção de peças de época.",
+      type: "Comércio",
+      style: "Art Déco",
+      decade: "1940",
+      material: "Metal"
+    },
+    {
+      id: "silva",
+      name: "Chapelaria Silva",
+      image: "logos/logo-10.svg",
+      gridWidth: 7,
+      gridHeight: 3,
+      description: "Uma das últimas chapelarias tradicionais do norte de Portugal, com uma colecção única de chapéus artesanais.",
+      type: "Comércio",
+      style: "Vintage",
+      decade: "1930",
+      material: "Pintado"
+    },
+    {
+      id: "nobre",
+      name: "Sapataria Nobre",
+      image: "logos/logo-11.svg",
+      gridWidth: 4,
+      gridHeight: 3,
+      description: "Sapataria com tradição de calçado feito à medida, usando técnicas artesanais centenárias.",
+      type: "Comércio",
+      style: "Vintage",
+      decade: "1950",
+      material: "Pintado"
+    },
+    {
+      id: "minho",
+      name: "Drogaria Minho",
+      image: "logos/logo-12.svg",
+      gridWidth: 8,
+      gridHeight: 4,
+      description: "Drogaria e bazar com um vasto sortido de produtos para o lar, jardim e bricolagem.",
+      type: "Comércio",
+      style: "Moderno",
+      decade: "1970",
+      material: "Néon"
+    },
+    {
+      id: "faria",
+      name: "Tabacaria Faria",
+      image: "logos/logo-13.svg",
+      gridWidth: 5,
+      gridHeight: 3,
+      description: "Tabacaria e papelaria no centro histórico, ponto de encontro e referência na cidade desde há décadas.",
+      type: "Comércio",
+      style: "Pintado à mão",
+      decade: "1960",
+      material: "Pintado"
+    },
+    {
+      id: "real",
+      name: "Ourivesaria Real",
+      image: "logos/logo-14.svg",
+      gridWidth: 6,
+      gridHeight: 4,
+      description: "Ourivesaria com peças exclusivas em ouro e prata, especialistas em joalharia tradicional minhota.",
+      type: "Comércio",
+      style: "Neoclássico",
+      decade: "1940",
+      material: "Metal"
+    },
+    {
+      id: "tipografia",
+      name: "Tipografia Braga",
+      image: "logos/logo-15.svg",
+      gridWidth: 9,
+      gridHeight: 5,
+      description: "Tipografia histórica com prelos de chumbo e técnicas de impressão centenárias, produtora dos cartazes e publicações mais emblemáticos da região.",
+      type: "Serviços",
+      style: "Art Déco",
+      decade: "1930",
+      material: "Metal"
+    },
+    {
+      id: "povo",
+      name: "Mercearia do Povo",
+      image: "logos/logo-16.svg",
+      gridWidth: 7,
+      gridHeight: 4,
+      description: "Mercearia de bairro com produtos locais e regionais, preservando o espírito do comércio tradicional bracarense.",
+      type: "Alimentação",
+      style: "Pintado à mão",
+      decade: "1980",
+      material: "Pintado"
+    }
+  ]
+};
